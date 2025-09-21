@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love is Beautiful - BA</title>
+    <!--styles-->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!--fonts-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap">
+</head>
+<body>
+    <!--Floating Hearts Background-->
+    <div class="hearts" aria-hidden="true">
+        <span>💖</span>
+        <span>❤️</span>
+        <span>💞</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💓</span>
+    </div>
+
+    <!--Hero-->
+    <header class="hero" id="home">
+        <div class="hero-inner container">
+            <div class="hero-text">
+                <h1>💖 Love is Beautiful 💖</h1>
+                <p class="subtitle">Celebrating small moments, endless smiles and warm memories.</p>
+
+                <div class="cta-row">
+                    <a class="btn primary" href="#message">Read the Message</a>
+                    <a class="btn ghost" href="#gallery">Lovely Gallery</a>
+                </div>
+
+                <!--Music Control-->
+                <div class="music-control">
+                    <button id="musicBtn" class="music-btn" aria-pressed="false">🎵 Play Music</button>
+                    <span class="music-credit">Music: <a href="assets/[iSongs.info] 04 - Kshanam Kshanam.mp3" target="_blank" rel="noopener">Bensound (Romantic)</a></span>
+                </div> 
+            </div>
+            <div class="hero-photo">
+                <img src="assets/images/background.png" alt="Romantic scene">
+            </div>
+        </div>
+    </header>
+
+    <!--Message Section-->
+    <section id="message" class="message container">
+        <h2>💌 A Special Message</h2>
+        <p class="message-text">
+            Love begins with a smile, grows with a kiss, and is cherished forever in the quiet moments. 
+            It's the warmth you feel when someone cares - small acts, steady support and shared laughter.
+            Take time to make memories, speak kindly, and love deeply.
+        </p>
+    </section>
+
+    <!--gallery-->
+    <section id="gallery" class="gallery container">
+        <h2>❤️ Lovely Moments</h2>
+        <div class="gallery-grid">
+            <div class="card"><img src="assets/images/Rose.jpg" alt="Rose"></div>
+            <div class="card"><img src="assets/images/Couple.jpg" alt="Couple"></div>
+            <div class="card"><img src="assets/images/Romantic.jpg" alt="Romantic lights"></div>
+            <div class="card"><img src="assets/images/Night sky.jpg" alt="Night sky"></div>
+        </div>
+    </section>
+
+    <!--Quote-->
+    <section class="quote container">
+        <blockquote>
+            "Love does not consist in gazing at each other, but in looking outward together in the same direction." - Antoine de Saint-Exupery
+        </blockquote>
+    </section>
+
+    <!--Footer-->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>Made with ❤️ by Anusha</p>
+            <p class="small">© 2025</p>
+        </div>
+    </footer>
+
+    <!--Audio (background)-->
+    <audio id="bgMusic" loop preload="none">
+        <source src="assets/[iSongs.info] 04 - Kshanam Kshanam.mp3" type="audio/mpeg">
+    </audio>
+
+    <!--small JS-->
+    <script src="main.js"></script>
+</body> 
+</html>
